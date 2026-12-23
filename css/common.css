@@ -128,7 +128,7 @@ ul {
 /* max-width keeps the page free of horizontal scroll next to a scrollbar. */
 @media (min-width: 320px) {
   .container {
-    max-width: 320px;
+    max-width: 428px;
   }
 }
 
