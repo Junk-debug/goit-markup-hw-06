@@ -21,13 +21,12 @@ ul {
 }
 
 .container {
-  width: 1158px;
   margin: 0 auto;
-  padding: 0 15px;
+  padding: 0 16px;
 }
 
 .section {
-  padding: 120px 0;
+  padding: 96px 0;
 }
 
 .sr-only {
@@ -122,4 +121,28 @@ ul {
 .primary-action:hover,
 .primary-action:focus {
   background-color: #404bbf;
+}
+
+/* max-width keeps the page free of horizontal scroll next to a scrollbar. */
+@media (min-width: 320px) {
+  .container {
+    max-width: 320px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1158px) {
+  .container {
+    max-width: 1158px;
+    padding: 0 15px;
+  }
+
+  .section {
+    padding: 120px 0;
+  }
 }
