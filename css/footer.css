@@ -1,5 +1,5 @@
 .bottom-bar {
-  padding: 100px 0;
+  padding: 96px 0;
   color: #f4f4fd;
   background-color: #2e2f42;
 }
@@ -13,14 +13,6 @@
   width: fit-content;
   margin-bottom: 16px;
   color: #f4f4fd;
-}
-
-.bottom-bar-text {
-  width: 264px;
-}
-
-.bottom-bar-socials {
-  margin-left: 120px;
 }
 
 .bottom-bar-title {
@@ -38,17 +30,11 @@
   background-color: #31d0aa;
 }
 
-.bottom-bar-subscription {
-  margin-left: auto;
-}
-
 .subscription-form {
   display: flex;
-  gap: 24px;
 }
 
 .subscription-input {
-  width: 264px;
   height: 40px;
   padding: 8px 16px;
   border: 1px solid #fff;
@@ -95,4 +81,66 @@
 
 .subscription-icon {
   fill: #fff;
+}
+
+@media (max-width: 767px) {
+  .bottom-bar-container {
+    flex-direction: column;
+    gap: 72px;
+  }
+
+  .bottom-bar-logo {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .bottom-bar-title {
+    text-align: center;
+  }
+
+  .bottom-bar-social-list {
+    justify-content: center;
+  }
+
+  .subscription-form {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .subscription-submit {
+    align-self: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .bottom-bar-text,
+  .subscription-input {
+    width: 264px;
+  }
+
+  .subscription-form {
+    gap: 24px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1157px) {
+  .bottom-bar-container {
+    flex-wrap: wrap;
+    gap: 72px 24px;
+    padding: 0 108px;
+  }
+}
+
+@media (min-width: 1158px) {
+  .bottom-bar {
+    padding: 100px 0;
+  }
+
+  .bottom-bar-socials {
+    margin-left: 120px;
+  }
+
+  .bottom-bar-subscription {
+    margin-left: auto;
+  }
 }
