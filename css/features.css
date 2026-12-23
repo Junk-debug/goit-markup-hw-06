@@ -4,11 +4,12 @@
 
 .features-list {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  gap: 72px 24px;
 }
 
 .features-item {
-  flex-basis: calc((100% - 72px) / 4);
+  flex-basis: 100%;
 }
 
 .features-icon-box {
@@ -26,4 +27,42 @@
 .features-icon {
   color: #4d5ae5;
   fill: #2e2f42;
+}
+
+@media (max-width: 767px) {
+  .features-heading {
+    text-align: center;
+  }
+
+  .features-text {
+    max-width: 264px;
+  }
+}
+
+@media (max-width: 1157px) {
+  .features-icon-box {
+    display: none;
+  }
+
+  .features-heading {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.11111;
+  }
+
+  .features-text {
+    font-weight: 500;
+  }
+}
+
+@media (min-width: 768px) {
+  .features-item {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+}
+
+@media (min-width: 1158px) {
+  .features-item {
+    flex-basis: calc((100% - 72px) / 4);
+  }
 }
