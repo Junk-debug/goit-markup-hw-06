@@ -27,9 +27,10 @@
 .modal {
   position: relative;
   flex-shrink: 0;
-  width: 408px;
+  width: calc(100% - 32px);
+  max-width: 288px;
   margin: auto;
-  padding: 72px 24px 24px;
+  padding: 72px 16px 24px;
   border-radius: 4px;
   background-color: #fcfcfc;
   box-shadow:
@@ -204,4 +205,11 @@
 
 .agreement-anchor {
   color: #4d5ae5;
+}
+
+@media (min-width: 768px) {
+  .modal {
+    max-width: 408px;
+    padding: 72px 24px 24px;
+  }
 }
