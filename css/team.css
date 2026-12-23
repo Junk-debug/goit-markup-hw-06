@@ -1,0 +1,37 @@
+.team {
+  background-color: #f4f4fd;
+}
+
+.team-list {
+  display: flex;
+  gap: 24px;
+}
+
+.team-member {
+  flex-basis: calc((100% - 72px) / 4);
+  border-radius: 0 0 4px 4px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow:
+    0 1px 6px rgba(46, 47, 66, 0.08),
+    0 1px 1px rgba(46, 47, 66, 0.16),
+    0 2px 1px rgba(46, 47, 66, 0.08);
+}
+
+.team-member-content {
+  padding: 32px 16px;
+}
+
+.team-member-position {
+  margin-bottom: 8px;
+}
+
+.team-social-list {
+  justify-content: center;
+  gap: 24px;
+}
+
+.team-social-list .social-anchor:hover,
+.team-social-list .social-anchor:focus {
+  background-color: #404bbf;
+}
