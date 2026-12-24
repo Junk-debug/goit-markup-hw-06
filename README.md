@@ -13,6 +13,7 @@ Live page: https://junk-debug.github.io/goit-markup-hw-06/
 - `css/mobile-menu.css`: mobile menu
 - `css/modal.css`: backdrop, modal window and request form
 - `js/popups.js`: opens and closes the mobile menu and the modal window
+- `js/header.js`: highlights the navigation link of the section on screen
 - `images/`: team, portfolio and Hero photos exported from the design, `-2x` files are for screens with double pixel density
 - `images/icons.svg`: SVG sprite with all icons
 
