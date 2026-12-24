@@ -12,6 +12,7 @@ Live page: https://junk-debug.github.io/goit-markup-hw-06/
 - `css/header.css`, `hero.css`, `features.css`, `team.css`, `portfolio.css`, `footer.css`: styles of the page blocks
 - `css/mobile-menu.css`: mobile menu
 - `css/modal.css`: backdrop, modal window and request form
+- `js/popups.js`: opens and closes the mobile menu and the modal window
 - `images/`: team, portfolio and Hero photos exported from the design, `-2x` files are for screens with double pixel density
 - `images/icons.svg`: SVG sprite with all icons
 
@@ -21,8 +22,8 @@ The styles are written Mobile First: 320px (mobile), 768px (tablet) and 1158px (
 
 ## Mobile menu
 
-The menu is hidden by default. Add the `is-open` class to the `.mobile-menu` element to show it.
+The menu is hidden by default. The burger button opens it; it is shown by the `is-open` class on the `.mobile-menu` element.
 
 ## Modal window
 
-The modal is hidden by default. Add the `is-open` class to the `.backdrop` element to show it.
+The modal is hidden by default. The "Order Service" button opens it; it is shown by the `is-open` class on the `.backdrop` element.
