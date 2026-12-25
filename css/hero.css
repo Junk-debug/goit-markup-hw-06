@@ -1,6 +1,8 @@
 .hero {
   --hero-photo: url('../images/hero-mobile.jpg');
 
+  max-width: 1440px;
+  margin: 0 auto;
   padding: 72px 0;
   text-align: center;
   background-color: #2e2f42;
@@ -53,9 +55,6 @@
     --hero-photo: url('../images/hero-desktop.jpg');
 
     padding: 188px 0;
-    background-size:
-      auto,
-      1440px 600px;
   }
 
   .hero-heading {
