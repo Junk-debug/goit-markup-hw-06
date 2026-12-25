@@ -1,5 +1,3 @@
-@import 'https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css';
-
 html {
   scroll-behavior: smooth;
   /* The height of the sticky header. */
@@ -24,9 +22,11 @@ ul {
 
 ul {
   padding: 0;
+  list-style: none;
 }
 
 .container {
+  max-width: 320px;
   margin: 0 auto;
   padding: 0 16px;
 }
@@ -46,10 +46,6 @@ ul {
   clip: rect(0 0 0 0);
   clip-path: inset(100%);
   margin: -1px;
-}
-
-.plain-list {
-  list-style: none;
 }
 
 .logo {
@@ -129,13 +125,6 @@ ul {
 .primary-action:hover,
 .primary-action:focus {
   background-color: #404bbf;
-}
-
-/* max-width keeps the page free of horizontal scroll next to a scrollbar. */
-@media (min-width: 320px) {
-  .container {
-    max-width: 428px;
-  }
 }
 
 @media (min-width: 768px) {

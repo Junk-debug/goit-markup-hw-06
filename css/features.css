@@ -39,12 +39,6 @@
   }
 }
 
-@media (min-width: 360px) and (max-width: 767px) {
-  .features-text {
-    max-width: none;
-  }
-}
-
 @media (max-width: 1157px) {
   .features-icon-box {
     display: none;
